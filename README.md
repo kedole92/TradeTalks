@@ -1,2 +1,2 @@
 # TradeTalks
-Placeholder for new application.
+Placeholder for new sample application.
